@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Subscription Form</title>
+    <style>
+        table {
+            border: 1px solid black;
+            border-collapse: collapse;
+            width: 500px;
+            margin: 30px auto;
+            font-family: Arial, sans-serif;
+        }
+        td {
+            padding: 8px;
+        }
+        h3 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <td colspan="2">
+            <h3>Yes! I want to subscribe to <i>Mag-O-Zine</i></h3>
+        </td>
+    </tr>
+
+    <tr>
+        <td>First Name:</td>
+        <td><input type="text" required></td>
+    </tr>
+
+    <tr>
+        <td>Last Name:</td>
+        <td><input type="text" required></td>
+    </tr>
+
+    <tr>
+        <td>Address:</td>
+        <td><input type="text" required></td>
+    </tr>
+
+    <tr>
+        <td>City:</td>
+        <td><input type="text" required></td>
+    </tr>
+
+    <tr>
+        <td>State:</td>
+        <td><input type="text" required></td>
+    </tr>
+
+    <tr>
+        <td>Zip:</td>
+        <td><input type="number" required></td>
+    </tr>
+
+    <tr>
+        <td>Subscribe for:</td>
+        <td>
+            <input type="checkbox"> 1 year ($19.95)<br>
+            <input type="checkbox"> 2 years ($35.00)
+        </td>
+    </tr>
+
+    <tr>
+        <td>More Information:</td>
+        <td>
+            <input type="checkbox"> Computer-Zine<br>
+            <input type="checkbox"> Fishing-Zine<br>
+            <input type="checkbox"> Cat-O-Zine
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="Submit">
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magazine Subscription Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+        }
+        .container {
+            border: 1px solid gray;
+            background: #fff;
+            padding: 20px;
+            width: 450px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+        .container p {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        input[type="text"], input[type="number"] {
+            width: 100%;
+            margin: 6px 0;
+            padding: 8px;
+            border: 1px solid #aaa;
+        }
+        .row {
+            display: flex;
+            gap: 10px;
+        }
+        .row .half {
+            flex: 1;
+        }
+        .checkbox-group {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <form>
+
+        <p>Yes! I want to subscribe to <i>Mag-O-Zine</i></p>
+
+        <div class="row">
+            <div class="half">
+                <input type="text" placeholder="First Name" required>
+            </div>
+            <div class="half">
+                <input type="text" placeholder="Last Name" required>
+            </div>
+        </div>
+
+        <input type="text" placeholder="Address" required>
+
+        <div class="row">
+            <div class="half">
+                <input type="text" placeholder="City" required>
+            </div>
+            <div class="half">
+                <input type="text" placeholder="State" required>
+            </div>
+        </div>
+
+        <input type="number" placeholder="Zip Code" required>
+
+        <div class="checkbox-group">
+            <label>Subscribe for:</label><br>
+            <input type="checkbox" name="duration"> 1 year ($19.95)<br>
+            <input type="checkbox" name="duration"> 2 years ($35.00)
+        </div>
+
+        <div class="checkbox-group">
+            Send me more information about:<br>
+            <input type="checkbox" name="info"> Computer-Zine<br>
+            <input type="checkbox" name="info"> Fishing-Zine<br>
+            <input type="checkbox" name="info"> Cat-O-Zine<br>
+        </div>
+
+        <input type="submit" value="Submit">
+
+    </form>
+</div>
+
+</body>
+</html>
